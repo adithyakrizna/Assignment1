@@ -1,0 +1,252 @@
+==========================================
+EC2 SYSTEM REPORT - Fri Dec  4 09:05:01 UTC 2026
+==========================================
+
+--- RUNNING SERVICES ---
+  UNIT                                           LOAD   ACTIVE SUB     DESCRIPTION
+  acpid.service                                  loaded active running ACPI event daemon
+  chrony.service                                 loaded active running chrony, an NTP client/server
+  cron.service                                   loaded active running Regular background program processing daemon
+  dbus.service                                   loaded active running D-Bus System Message Bus
+  fwupd.service                                  loaded active running Firmware update daemon
+  getty@tty1.service                             loaded active running Getty on tty1
+  irqbalance.service                             loaded active running irqbalance daemon
+  ModemManager.service                           loaded active running Modem Manager
+  multipathd.service                             loaded active running Device-Mapper Multipath Device Controller
+
+--- CPU USAGE ---
+CPU Load: 0%
+
+--- MEMORY USAGE ---
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       316Mi       208Mi       2.7Mi       499Mi       592Mi
+Swap:             0B          0B          0B
+
+--- DISK USAGE ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       6.7G  2.3G  4.4G  34% /
+==========================================
+==========================================
+EC2 SYSTEM REPORT - Fri Dec  4 10:05:01 UTC 2026
+==========================================
+
+--- RUNNING SERVICES ---
+  UNIT                                           LOAD   ACTIVE SUB     DESCRIPTION
+  acpid.service                                  loaded active running ACPI event daemon
+  chrony.service                                 loaded active running chrony, an NTP client/server
+  cron.service                                   loaded active running Regular background program processing daemon
+  dbus.service                                   loaded active running D-Bus System Message Bus
+  fwupd.service                                  loaded active running Firmware update daemon
+  getty@tty1.service                             loaded active running Getty on tty1
+  irqbalance.service                             loaded active running irqbalance daemon
+  ModemManager.service                           loaded active running Modem Manager
+  multipathd.service                             loaded active running Device-Mapper Multipath Device Controller
+
+--- CPU USAGE ---
+CPU Load: 0%
+
+--- MEMORY USAGE ---
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       315Mi       208Mi       2.7Mi       500Mi       593Mi
+Swap:             0B          0B          0B
+
+--- DISK USAGE ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       6.7G  2.3G  4.4G  34% /
+==========================================
+==========================================
+EC2 SYSTEM REPORT - Fri Dec  4 11:05:01 UTC 2026
+==========================================
+
+--- RUNNING SERVICES ---
+  UNIT                                           LOAD   ACTIVE SUB     DESCRIPTION
+  acpid.service                                  loaded active running ACPI event daemon
+  chrony.service                                 loaded active running chrony, an NTP client/server
+  cron.service                                   loaded active running Regular background program processing daemon
+  dbus.service                                   loaded active running D-Bus System Message Bus
+  fwupd.service                                  loaded active running Firmware update daemon
+  getty@tty1.service                             loaded active running Getty on tty1
+  irqbalance.service                             loaded active running irqbalance daemon
+  ModemManager.service                           loaded active running Modem Manager
+  multipathd.service                             loaded active running Device-Mapper Multipath Device Controller
+
+--- CPU USAGE ---
+CPU Load: 0%
+
+--- MEMORY USAGE ---
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       316Mi       207Mi       2.7Mi       500Mi       592Mi
+Swap:             0B          0B          0B
+
+--- DISK USAGE ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       6.7G  2.3G  4.4G  34% /
+==========================================
+==========================================
+EC2 SYSTEM REPORT - Fri Dec  4 12:05:01 UTC 2026
+==========================================
+
+--- RUNNING SERVICES ---
+  UNIT                                           LOAD   ACTIVE SUB     DESCRIPTION
+  acpid.service                                  loaded active running ACPI event daemon
+  chrony.service                                 loaded active running chrony, an NTP client/server
+  cron.service                                   loaded active running Regular background program processing daemon
+  dbus.service                                   loaded active running D-Bus System Message Bus
+  fwupd.service                                  loaded active running Firmware update daemon
+  getty@tty1.service                             loaded active running Getty on tty1
+  irqbalance.service                             loaded active running irqbalance daemon
+  ModemManager.service                           loaded active running Modem Manager
+  multipathd.service                             loaded active running Device-Mapper Multipath Device Controller
+
+--- CPU USAGE ---
+CPU Load: 4.2%
+
+--- MEMORY USAGE ---
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       314Mi       208Mi       2.7Mi       500Mi       594Mi
+Swap:             0B          0B          0B
+
+--- DISK USAGE ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       6.7G  2.3G  4.4G  34% /
+==========================================
+==========================================
+EC2 SYSTEM REPORT - Fri Dec  4 13:05:01 UTC 2026
+==========================================
+
+--- RUNNING SERVICES ---
+  UNIT                                           LOAD   ACTIVE SUB     DESCRIPTION
+  acpid.service                                  loaded active running ACPI event daemon
+  chrony.service                                 loaded active running chrony, an NTP client/server
+  cron.service                                   loaded active running Regular background program processing daemon
+  dbus.service                                   loaded active running D-Bus System Message Bus
+  fwupd.service                                  loaded active running Firmware update daemon
+  getty@tty1.service                             loaded active running Getty on tty1
+  irqbalance.service                             loaded active running irqbalance daemon
+  ModemManager.service                           loaded active running Modem Manager
+  multipathd.service                             loaded active running Device-Mapper Multipath Device Controller
+
+--- CPU USAGE ---
+CPU Load: 0%
+
+--- MEMORY USAGE ---
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       313Mi       209Mi       2.7Mi       501Mi       594Mi
+Swap:             0B          0B          0B
+
+--- DISK USAGE ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       6.7G  2.3G  4.4G  34% /
+==========================================
+==========================================
+EC2 SYSTEM REPORT - Fri Dec  4 14:05:01 UTC 2026
+==========================================
+
+--- RUNNING SERVICES ---
+  UNIT                                           LOAD   ACTIVE SUB     DESCRIPTION
+  acpid.service                                  loaded active running ACPI event daemon
+  chrony.service                                 loaded active running chrony, an NTP client/server
+  cron.service                                   loaded active running Regular background program processing daemon
+  dbus.service                                   loaded active running D-Bus System Message Bus
+  fwupd.service                                  loaded active running Firmware update daemon
+  getty@tty1.service                             loaded active running Getty on tty1
+  irqbalance.service                             loaded active running irqbalance daemon
+  ModemManager.service                           loaded active running Modem Manager
+  multipathd.service                             loaded active running Device-Mapper Multipath Device Controller
+
+--- CPU USAGE ---
+CPU Load: 0%
+
+--- MEMORY USAGE ---
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       314Mi       207Mi       2.7Mi       501Mi       593Mi
+Swap:             0B          0B          0B
+
+--- DISK USAGE ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       6.7G  2.3G  4.4G  34% /
+==========================================
+==========================================
+EC2 SYSTEM REPORT - Fri Dec  4 15:05:01 UTC 2026
+==========================================
+
+--- RUNNING SERVICES ---
+  UNIT                                           LOAD   ACTIVE SUB     DESCRIPTION
+  acpid.service                                  loaded active running ACPI event daemon
+  chrony.service                                 loaded active running chrony, an NTP client/server
+  cron.service                                   loaded active running Regular background program processing daemon
+  dbus.service                                   loaded active running D-Bus System Message Bus
+  fwupd.service                                  loaded active running Firmware update daemon
+  getty@tty1.service                             loaded active running Getty on tty1
+  irqbalance.service                             loaded active running irqbalance daemon
+  ModemManager.service                           loaded active running Modem Manager
+  multipathd.service                             loaded active running Device-Mapper Multipath Device Controller
+
+--- CPU USAGE ---
+CPU Load: 0%
+
+--- MEMORY USAGE ---
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       316Mi       198Mi       2.7Mi       508Mi       592Mi
+Swap:             0B          0B          0B
+
+--- DISK USAGE ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       6.7G  2.3G  4.4G  34% /
+==========================================
+==========================================
+EC2 SYSTEM REPORT - Fri Dec  4 16:05:01 UTC 2026
+==========================================
+
+--- RUNNING SERVICES ---
+  UNIT                                           LOAD   ACTIVE SUB     DESCRIPTION
+  acpid.service                                  loaded active running ACPI event daemon
+  chrony.service                                 loaded active running chrony, an NTP client/server
+  cron.service                                   loaded active running Regular background program processing daemon
+  dbus.service                                   loaded active running D-Bus System Message Bus
+  fwupd.service                                  loaded active running Firmware update daemon
+  getty@tty1.service                             loaded active running Getty on tty1
+  irqbalance.service                             loaded active running irqbalance daemon
+  ModemManager.service                           loaded active running Modem Manager
+  multipathd.service                             loaded active running Device-Mapper Multipath Device Controller
+
+--- CPU USAGE ---
+CPU Load: 0%
+
+--- MEMORY USAGE ---
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       314Mi       200Mi       2.7Mi       509Mi       594Mi
+Swap:             0B          0B          0B
+
+--- DISK USAGE ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       6.7G  2.3G  4.4G  34% /
+==========================================
+==========================================
+EC2 SYSTEM REPORT - Fri Dec  4 16:54:06 UTC 2026
+==========================================
+
+--- RUNNING SERVICES ---
+  UNIT                                           LOAD   ACTIVE SUB     DESCRIPTION
+  acpid.service                                  loaded active running ACPI event daemon
+  chrony.service                                 loaded active running chrony, an NTP client/server
+  cron.service                                   loaded active running Regular background program processing daemon
+  dbus.service                                   loaded active running D-Bus System Message Bus
+  fwupd.service                                  loaded active running Firmware update daemon
+  getty@tty1.service                             loaded active running Getty on tty1
+  irqbalance.service                             loaded active running irqbalance daemon
+  ModemManager.service                           loaded active running Modem Manager
+  multipathd.service                             loaded active running Device-Mapper Multipath Device Controller
+
+--- CPU USAGE ---
+CPU Load: 0%
+
+--- MEMORY USAGE ---
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       332Mi       176Mi       2.7Mi       515Mi       576Mi
+Swap:             0B          0B          0B
+
+--- DISK USAGE ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       6.7G  2.3G  4.4G  34% /
+==========================================
